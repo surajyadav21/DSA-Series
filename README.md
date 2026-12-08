@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/surajyadav21/DSA-Series/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3783-mirror-distance-of-an-integer](https://github.com/surajyadav21/DSA-Series/tree/master/3783-mirror-distance-of-an-integer) |
 | [3875-construct-uniform-parity-array-i](https://github.com/surajyadav21/DSA-Series/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/surajyadav21/DSA-Series/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/surajyadav21/DSA-Series/tree/master/3895-count-digit-appearances) |
 | [3945-digit-frequency-score](https://github.com/surajyadav21/DSA-Series/tree/master/3945-digit-frequency-score) |
 ## Recursion
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/surajyadav21/DSA-Series/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/surajyadav21/DSA-Series/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/surajyadav21/DSA-Series/tree/master/3794-reverse-string-prefix) |
+| [3894-traffic-signal-color](https://github.com/surajyadav21/DSA-Series/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -426,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/surajyadav21/DSA-Series/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/surajyadav21/DSA-Series/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3701-compute-alternating-sum](https://github.com/surajyadav21/DSA-Series/tree/master/3701-compute-alternating-sum) |
+| [3894-traffic-signal-color](https://github.com/surajyadav21/DSA-Series/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/surajyadav21/DSA-Series/tree/master/3925-concatenate-array-with-reverse) |
 ## Memoization
 |  |
