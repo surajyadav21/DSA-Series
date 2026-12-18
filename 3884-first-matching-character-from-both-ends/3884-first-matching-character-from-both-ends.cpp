@@ -1,18 +1,12 @@
 class Solution {
 public:
     int firstMatchingIndex(string s) {
-        int i=0, j=s.size()-1;
-        int ans = -1;
-        while(i <= j){
-            if(s[i]==s[j]){
-                ans = i;
-                break;
+       int n = s.size();
+       for(int i=0; i<=n/2; i++){
+            if(s[i] == s[n-i-1]){
+                return i;
             }
-            else{
-                i++;
-                j--;
-            }
-        }
-        return ans;
+       }
+       return -1;
     }
 };
