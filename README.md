@@ -244,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/surajyadav21/DSA-Series/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/surajyadav21/DSA-Series/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/surajyadav21/DSA-Series/tree/master/0771-jewels-and-stones) |
+| [1021-remove-outermost-parentheses](https://github.com/surajyadav21/DSA-Series/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/surajyadav21/DSA-Series/tree/master/1108-defanging-an-ip-address) |
 | [1446-consecutive-characters](https://github.com/surajyadav21/DSA-Series/tree/master/1446-consecutive-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/surajyadav21/DSA-Series/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -497,12 +498,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/surajyadav21/DSA-Series/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/surajyadav21/DSA-Series/tree/master/0234-palindrome-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/surajyadav21/DSA-Series/tree/master/1019-next-greater-node-in-linked-list) |
+| [1021-remove-outermost-parentheses](https://github.com/surajyadav21/DSA-Series/tree/master/1021-remove-outermost-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/surajyadav21/DSA-Series/tree/master/2000-reverse-prefix-of-word) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/surajyadav21/DSA-Series/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/surajyadav21/DSA-Series/tree/master/0020-valid-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/surajyadav21/DSA-Series/tree/master/1021-remove-outermost-parentheses) |
 ## Monotonic Stack
 |  |
 | ------- |
