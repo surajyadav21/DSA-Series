@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3701-compute-alternating-sum](https://github.com/surajyadav21/DSA-Series/tree/master/3701-compute-alternating-sum) |
 | [3731-find-missing-elements](https://github.com/surajyadav21/DSA-Series/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/surajyadav21/DSA-Series/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/surajyadav21/DSA-Series/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/surajyadav21/DSA-Series/tree/master/3866-first-unique-even-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/surajyadav21/DSA-Series/tree/master/3875-construct-uniform-parity-array-i) |
 | [3895-count-digit-appearances](https://github.com/surajyadav21/DSA-Series/tree/master/3895-count-digit-appearances) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3668-restore-finishing-order](https://github.com/surajyadav21/DSA-Series/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/surajyadav21/DSA-Series/tree/master/3731-find-missing-elements) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/surajyadav21/DSA-Series/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3842-toggle-light-bulbs](https://github.com/surajyadav21/DSA-Series/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/surajyadav21/DSA-Series/tree/master/3866-first-unique-even-element) |
 | [3945-digit-frequency-score](https://github.com/surajyadav21/DSA-Series/tree/master/3945-digit-frequency-score) |
 ## Linked List
@@ -374,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/surajyadav21/DSA-Series/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3467-transform-array-by-parity](https://github.com/surajyadav21/DSA-Series/tree/master/3467-transform-array-by-parity) |
 | [3731-find-missing-elements](https://github.com/surajyadav21/DSA-Series/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/surajyadav21/DSA-Series/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -464,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/surajyadav21/DSA-Series/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/surajyadav21/DSA-Series/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3701-compute-alternating-sum](https://github.com/surajyadav21/DSA-Series/tree/master/3701-compute-alternating-sum) |
+| [3842-toggle-light-bulbs](https://github.com/surajyadav21/DSA-Series/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/surajyadav21/DSA-Series/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/surajyadav21/DSA-Series/tree/master/3925-concatenate-array-with-reverse) |
 ## Memoization
