@@ -230,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3658-gcd-of-odd-and-even-sums](https://github.com/surajyadav21/DSA-Series/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/surajyadav21/DSA-Series/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3783-mirror-distance-of-an-integer](https://github.com/surajyadav21/DSA-Series/tree/master/3783-mirror-distance-of-an-integer) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/surajyadav21/DSA-Series/tree/master/3857-minimum-cost-to-split-into-ones) |
 | [3875-construct-uniform-parity-array-i](https://github.com/surajyadav21/DSA-Series/tree/master/3875-construct-uniform-parity-array-i) |
 | [3894-traffic-signal-color](https://github.com/surajyadav21/DSA-Series/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/surajyadav21/DSA-Series/tree/master/3895-count-digit-appearances) |
@@ -384,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/surajyadav21/DSA-Series/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/surajyadav21/DSA-Series/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/surajyadav21/DSA-Series/tree/master/0152-maximum-product-subarray) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/surajyadav21/DSA-Series/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## Bit Manipulation
 |  |
 | ------- |
