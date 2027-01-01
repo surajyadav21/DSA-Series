@@ -205,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/surajyadav21/DSA-Series/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/surajyadav21/DSA-Series/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/surajyadav21/DSA-Series/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/surajyadav21/DSA-Series/tree/master/0415-add-strings) |
 | [0728-self-dividing-numbers](https://github.com/surajyadav21/DSA-Series/tree/master/0728-self-dividing-numbers) |
 | [0989-add-to-array-form-of-integer](https://github.com/surajyadav21/DSA-Series/tree/master/0989-add-to-array-form-of-integer) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/surajyadav21/DSA-Series/tree/master/1232-check-if-it-is-a-straight-line) |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/surajyadav21/DSA-Series/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/surajyadav21/DSA-Series/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/surajyadav21/DSA-Series/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/surajyadav21/DSA-Series/tree/master/0415-add-strings) |
 | [0709-to-lower-case](https://github.com/surajyadav21/DSA-Series/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/surajyadav21/DSA-Series/tree/master/0771-jewels-and-stones) |
 | [1021-remove-outermost-parentheses](https://github.com/surajyadav21/DSA-Series/tree/master/1021-remove-outermost-parentheses) |
@@ -488,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/surajyadav21/DSA-Series/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/surajyadav21/DSA-Series/tree/master/0415-add-strings) |
 | [0867-transpose-matrix](https://github.com/surajyadav21/DSA-Series/tree/master/0867-transpose-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/surajyadav21/DSA-Series/tree/master/1688-count-of-matches-in-tournament) |
 | [1920-build-array-from-permutation](https://github.com/surajyadav21/DSA-Series/tree/master/1920-build-array-from-permutation) |
